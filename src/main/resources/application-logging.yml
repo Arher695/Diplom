@@ -1,0 +1,12 @@
+# Logging configuration
+logging.level.root=INFO
+logging.level.com.example.storagecloud4=DEBUG
+logging.level.com.example.storagecloud4.util=DEBUG
+logging.level.com.example.storagecloud4.filter=DEBUG
+logging.level.com.example.storagecloud4.controller=DEBUG
+logging.level.com.example.storagecloud4.service=DEBUG
+logging.level.org.springframework.security=DEBUG
+
+# Pattern format
+logging.pattern.console=%d{yyyy-MM-dd HH:mm:ss} - %level [%thread] [%logger{36}] %msg%n
+logging.pattern.file=%d{yyyy-MM-dd HH:mm:ss} - %level [%thread] [%logger{36}] %msg%n

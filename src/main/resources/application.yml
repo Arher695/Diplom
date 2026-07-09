@@ -1,0 +1,33 @@
+server:
+  servlet:
+    context-path: /cloud
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/storagecloud
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+  storage:
+    upload-dir: C:/Users/vsk/IdeaProjects/StorageCloud4/uploads
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
